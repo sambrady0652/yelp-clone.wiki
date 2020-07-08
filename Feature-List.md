@@ -29,7 +29,9 @@ Yelp is a website that provides a users access to a database of businesses. User
 
 ##### Bonus - Possibly implement "Friends"
 
+#### First Draft Database
 
+!https://github.com/sambrady0652/yelp-clone/blob/master/yelpDB.png
 
 -------
 ### Elements
