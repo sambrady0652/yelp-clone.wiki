@@ -1,6 +1,6 @@
 ## Yelp Project Features:
 
-- Users
+##### Users
     - Name
     - Sign up
     - Sign in
@@ -8,7 +8,7 @@
     - Rate
     - Add Pictures
 
-- Business Page
+##### Business Page
     - Name
     - Type
     - Phone Number
