@@ -1,5 +1,13 @@
-## Yelp Project Features:
+## Yelp Project:
+Yelp is a website that provides a
 
+1. Implement Users
+    - Create Guest Login
+    - Create and Login Users
+    
+2. Have Business Profiles
+
+### Elements
 ##### Users
     - Name
     - Sign up
@@ -16,8 +24,8 @@
     - Hours
     - Rating
     - Reviews
-    - 
-    - 
+    - Pictures
+
 ---------
 
 1. Business Page
