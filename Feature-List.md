@@ -58,5 +58,3 @@ Yelp is a website that provides a users access to a database of businesses. User
 - Bonus: Mark reviews as "funny", "cool", "useful", etc
 - Bonus: User Profile
 - Bonus: Friends
-
-Ian 
