@@ -24,7 +24,7 @@ Yelp is a website that provides a users access to a database of businesses. User
 - Incorporate map usage.
 
 ##### 5. Filter Functionality
-- Filter search results (price, category, etc)  
+- Filter search results (price, category, and amenities).  
 
 
 
