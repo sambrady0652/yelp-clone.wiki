@@ -7,6 +7,7 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### 1. User Management
 - Create Guest Login to demo site.
 - Allow Users to create account, login, and logout.
+- User template (basic information).
     
 ##### 2. Businesses Pages
 - Create template for business information, photos, links.
