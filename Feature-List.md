@@ -2,11 +2,11 @@
 
 Yelp is a website that provides a users access to a database of businesses. Users can review and rate businesses. Businesses can provide users with information about themselves.
 
-1. Implement Users
-    - Create Guest Login
-    - Create and Login Users
+##### 1. Implement Users
+- Create Guest Login to demo site.
+- Allow Users to create account, login, and logout.
     
-2. Have Business Profiles
+##### 2. Have Business Profiles
 
 ### Elements
 ##### Users
