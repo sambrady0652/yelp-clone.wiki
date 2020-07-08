@@ -7,19 +7,23 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### 1. User Management
 - Create Guest Login to demo site.
 - Allow Users to create account, login, and logout.
-- Logged in users can create reviews, ratings on businesses.
     
 ##### 2. Businesses Management
 - Create template for business information, photos, links.
 - Accepts reviews and ratings from users.
-- Populate amenities lists of boolean values.
+- Populate amenities list of boolean values.
 
-##### 3. Search Functionality
+##### 3. Reviews and Ratings
+- Allow users to create reviews and ratings on businesses.
+- Allow users to post pictures of businesses.
+- Allow users to tag reviews with pre-determined values.
+
+##### 4. Search Functionality
 - Users can search by business name, type.
 - Search by location (city or zip).
 
-##### 4. Filter Functionality
-- Filter search results (price, category  
+##### 5. Filter Functionality
+- Filter search results (price, category, etc)  
 
 
 
