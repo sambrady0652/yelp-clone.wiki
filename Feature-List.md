@@ -7,9 +7,17 @@
     - Rate
     - Add Pictures
 
-- Business
-    - Has a Rating
+- Business Page
+    - Name
+    - Type (Category)
+        - Phone Number
+        - Address
+        
+    - Rating
+    - Reviews
+    - Phone Number
     - 
+---------
 
 1. Business Page
 2. Search / Filters 
