@@ -26,6 +26,8 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### 5. Filter Functionality
 - Filter search results (price, category, and amenities).  
 
+##### Bonus - Possibly implement "Friends"
+
 
 
 -------
@@ -51,10 +53,3 @@ Yelp is a website that provides a users access to a database of businesses. User
 
 ---------
 
-1. Business Page
-2. Search / Filters 
-3. Reviews / Ratings
-4. Map
-- Bonus: Mark reviews as "funny", "cool", "useful", etc
-- Bonus: User Profile
-- Bonus: Friends
