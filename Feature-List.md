@@ -2,18 +2,21 @@
 
 Yelp is a website that provides a users access to a database of businesses. Users can review and rate businesses. Businesses can provide users with information about themselves.
 
-##### 1. Implement Users
+------
+### Plan for Implementation:
+##### 1. User Management
 - Create Guest Login to demo site.
 - Allow Users to create account, login, and logout.
 - Logged in users can create reviews, ratings on businesses.
     
-##### 2. Have Business Profiles
+##### 2. Businesses Management
 - Create template for business information, photos, links.
 - Accepts reviews and ratings from users.
 - Populate amenities lists of boolean values.
 
-#####
-
+##### 3. Search Functionality
+- 
+-------
 ### Elements
 ##### Users
     - Name
