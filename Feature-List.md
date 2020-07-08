@@ -1,4 +1,4 @@
-Main Features of This Project: 
+## Main Features of This Project: 
 
 ## Yelp Project
 
@@ -11,4 +11,4 @@ Main Features of This Project:
 
 - Business
     - Has a Rating
-    - Has a 
+    - 
