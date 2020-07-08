@@ -1,5 +1,6 @@
 ## Yelp Project:
-Yelp is a website that provides a
+
+Yelp is a website that provides a users access to a database of businesses. Users can review and rate businesses. Businesses can provide users with information about themselves.
 
 1. Implement Users
     - Create Guest Login
