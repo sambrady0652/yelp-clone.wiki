@@ -1,6 +1,7 @@
 ## Yelp Project Features:
 
 - Users
+    - Name
     - Sign up
     - Sign in
     - Comment
@@ -9,13 +10,13 @@
 
 - Business Page
     - Name
-    - Type (Category)
-        - Phone Number
-        - Address
-        
+    - Type
+    - Phone Number
+    - Address
+    - Hours
     - Rating
     - Reviews
-    - Phone Number
+    - 
     - 
 ---------
 
