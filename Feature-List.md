@@ -15,7 +15,14 @@ Yelp is a website that provides a users access to a database of businesses. User
 - Populate amenities lists of boolean values.
 
 ##### 3. Search Functionality
-- 
+- Users can search by business name, type.
+- Search by location (city or zip).
+
+##### 4. Filter Functionality
+- Filter search results (price, category  
+
+
+
 -------
 ### Elements
 ##### Users
@@ -29,6 +36,7 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### Business Page
     - Name
     - Type
+    - Subtype
     - Phone Number
     - Address
     - Hours
