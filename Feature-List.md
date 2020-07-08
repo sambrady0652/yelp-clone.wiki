@@ -10,6 +10,9 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### 2. Have Business Profiles
 - Create template for business information, photos, links.
 - Accepts reviews and ratings from users.
+- Populate amenities lists of boolean values.
+
+#####
 
 ### Elements
 ##### Users
