@@ -57,6 +57,7 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### 6. Bonus - Expanded Social Features
 - Users have a Friends List they can Add and Remove other Users to/from 
 - Users have a Favorites List they can Add and Remove Restaurants to/from
+- Restaurants with the most Favorites in each category (e.g. "Pizza") can be designated "Top Choice" on their Profile Page
 
 #### First Draft Database
 
