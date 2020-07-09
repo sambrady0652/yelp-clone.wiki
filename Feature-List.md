@@ -7,21 +7,22 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### 1. Account Management
 - A Guest Login Account is available to demo all features of the site as an Authorized User. 
 - New Users can create, read, update, and delete Account information to become an Authorized User. In order to create an account, users must provide the following information: 
-   - Name 
-   - Unique username
+   - First Name
+   - Last Name
    - Unique email 
    - City and State 
    - password
 
-- Authorized Users will have profile pages, which detail the following information:j
+- Authorized Users will have profile pages, which detail the following information:
    - Profile Picture
-   - Name
-   - Username 
+   - First Name
+   - Last Initial
    - Reviews
    - Ratings
    - Location
    - Photos
    - Reviews Score (see below for more details)
+< Note: Authorized Users do not have the ability to create, update, or remove Businesses from the site at this time
 
 ##### 2. Businesses Pages
 - Create template for business information, photos, links.
