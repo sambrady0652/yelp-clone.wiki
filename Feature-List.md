@@ -59,6 +59,10 @@ Yelp is a website that provides a users access to a database of businesses. User
 - Users have a Favorites List they can Add and Remove Restaurants to/from
 - Restaurants with the most Favorites in each category (e.g. "Pizza") can be designated "Top Choice" on their Profile Page
 
+##### 7. Provided README.md and Documentation
+- README will contain Screenshots of Implementation, Code Snippets, and detailed information of each Feature.
+- Documentation will contain schemas and wireframes.
+
 #### First Draft Database
 
 !(https://github.com/sambrady0652/yelp-clone/blob/master/yelpDB.png)
