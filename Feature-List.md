@@ -34,10 +34,15 @@ Yelp is a website that provides a users access to a database of businesses. User
    - Reviews 
    - Amenities list - a checkbox-style indicator of various restaurant qualities (e.g. "Delivery", "Outdoor Seating", etc.)
 
-##### 3. Reviews and Ratings
-- Authorized Users create reviews and ratings on businesses.
-- Allow users to post pictures of businesses.
-- Allow users to tag reviews with pre-determined values.
+##### 3. Reviews
+- Authorized Users can create, read, update, and remove Reviews of Restaurants.
+- A Review includes:
+  - A Rating from 1 to 5 Stars
+  - A Timestamp detailing when the rating was posted.
+  - Optional Photos
+  - Required Text Area field
+  - A 'Funny', 'Useful', and 'Cool' rating of the Review
+- Users can read Reviews on Restaurant Profile Pages, Users' Profile Pages, and the Splash Page in order of Newest First, Oldest First, Highest Rating(5 Stars) First, or Lowest Rating(1 Star) First 
 
 ##### 4. Search Functionality
 - Users can search by business name, type, amenities.
