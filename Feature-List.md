@@ -1,7 +1,6 @@
-## Yelp Project:
+## Project Overview:
 
-Yelp is a website that provides a users access to a database of businesses. Users can review and rate businesses. Businesses can provide users with information about themselves.
-
+Welp is a website that allows users to view, review, and search restaurants in their area. Users can search for their favorite restaurants by name, keyword, or location and refine their searches. 
 ------
 ### Plan for Implementation:
 ##### 1. User Accounts
