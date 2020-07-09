@@ -49,10 +49,8 @@ Yelp is a website that provides a users access to a database of businesses. User
 ##### 4. Search Functionality
 - Users can search for Restaurants by Name and/or Keywords 
 - Users can search by location (city or zip), but not by address or Geographical Nearness
-- Using MapBox, Users can view businesses by a geographical search.
-
-##### 5. Filter Functionality
-- Filter search results (price, category, and amenities).  
+- Faceted Search using MapBox, Users can view businesses on map feature.
+- Faceted Search Checkbox to filter search results by Amenities (e.g. "Has Outdoor Seating") 
 
 ##### Bonus - Possibly implement "Friends"
 
