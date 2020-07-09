@@ -1,5 +1,5 @@
-## Project Overview:
-
+### Project Overview:
+------
 Welp is a website that allows users to view, review, and search restaurants in their area. Users can search for their favorite restaurants by name, keyword, or location and refine their searches. 
 ------
 ### Plan for Implementation:
