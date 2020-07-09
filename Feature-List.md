@@ -33,7 +33,7 @@ Yelp is a website that provides a users access to a database of businesses. User
    - Average Star Rating 
    - Reviews 
    - Amenities list - a checkbox-style indicator of various restaurant qualities (e.g. "Delivery", "Outdoor Seating", etc.)
-   - Keywords 
+   - Keywords (e.g. "Pizza", "Burgers", etc.)
 
 ##### 3. Reviews
 - Authorized Users can create, read, update, and remove Reviews of Restaurants.
