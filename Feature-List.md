@@ -52,32 +52,13 @@ Yelp is a website that provides a users access to a database of businesses. User
 - Faceted Search using MapBox, Users can view businesses on map feature.
 - Faceted Search Checkbox to filter search results by Amenities (e.g. "Has Outdoor Seating") 
 
-##### Bonus - Possibly implement "Friends"
+##### 5. Site and Database are hosted by Heroku 
+
+##### 6. Bonus - Expanded Social Features
+- Users have a Friends List they can Add and Remove other Users to/from 
+- Users have a Favorites List they can Add and Remove Restaurants to/from
 
 #### First Draft Database
 
 !(https://github.com/sambrady0652/yelp-clone/blob/master/yelpDB.png)
-
--------
-### Elements
-##### Users
-    - Name
-    - Sign up
-    - Sign in
-    - Comment
-    - Rate
-    - Add Pictures
-
-##### Business Page
-    - Name
-    - Type
-    - Subtype
-    - Phone Number
-    - Address
-    - Hours
-    - Rating
-    - Reviews
-    - Pictures
-
----------
 
