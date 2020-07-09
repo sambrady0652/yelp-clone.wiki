@@ -21,5 +21,5 @@
 |**GET**    |*/api/restaurants/:id/reviews* |- returns all reviews associated with a single restaurant. |
 |**GET**    |*/api/users/:id/reviews*       |- returns all reviews associated with a single user.       |
 |**POST**   |*/api/reviews*                 |- submits a form, creating a new review instance.          |
-**PATCH** */api/reviews/:id* - submits a form, updating a single review.
-**DELETE** */api/reviews/:id* - from submission, sends *DESTROY* request for a single review.
+|**PATCH**  |*/api/reviews/:id*             |- submits a form, updating a single review.|
+|**DELETE** |*/api/reviews/:id*             |- from submission, sends *DESTROY* request for a single review.|
