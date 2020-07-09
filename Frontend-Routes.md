@@ -13,7 +13,9 @@ The following routes, defined in App, will render the component between NavBar a
 
 #### Users
 `/signup` Renders Sign Up Form 
+***
 `/login`  Renders Login Form 
+***
 `/add_photo` Renders Drag/Drop Page to update Profile Picture
 `/settings` Renders Profile Information Form
 `/users/:id` Renders Profile Page 
