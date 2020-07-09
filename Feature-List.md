@@ -6,8 +6,14 @@ Yelp is a website that provides a users access to a database of businesses. User
 ### Plan for Implementation:
 ##### 1. Account Management
 - A Guest Login Account is available to demo all features of the site as an Authorized User. 
-- Users can create, read, update, and delete their Account information as an Authorized User. (information detailed below)
-- Authorized Users will have profile pages, which detail the following information:
+- New Users can create, read, update, and delete Account information to become an Authorized User after login. 
+- Authorized Users will have profile pages, which detail the following information, provided at login:
+   - Name
+   - Username 
+   - Reviews
+   - Ratings
+   - Location
+   - Reviews Score (see below for more details)
 
 ##### 2. Businesses Pages
 - Create template for business information, photos, links.
