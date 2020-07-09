@@ -22,7 +22,7 @@ Yelp is a website that provides a users access to a database of businesses. User
    - Location
    - Photos
    - Reviews Score (see below for more details)
-< Note: Authorized Users do not have the ability to create, update, or remove Businesses from the site at this time
+> Note: Authorized Users do not have the ability to create, update, or remove Businesses from the site at this time
 
 ##### 2. Businesses Pages
 - Create template for business information, photos, links.
