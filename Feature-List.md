@@ -18,10 +18,10 @@ Yelp is a website that provides a users access to a database of businesses. User
    - First Name
    - Last Initial
    - Reviews (detailed below)
-   - Ratings (detailed below)
    - Location
    - Photos
    - Reviews Score (see below for more details)
+- Authorized Users will have a Settings Page, which allows them to change their name, email, password, location, and edit their Reviews.
 > Note: Authorized Users do not have the ability to create, update, or remove Restaurants from the site at this time
 
 ##### 2. Restaurant Pages
@@ -33,6 +33,7 @@ Yelp is a website that provides a users access to a database of businesses. User
    - Average Star Rating 
    - Reviews 
    - Amenities list - a checkbox-style indicator of various restaurant qualities (e.g. "Delivery", "Outdoor Seating", etc.)
+   - Keywords 
 
 ##### 3. Reviews
 - Authorized Users can create, read, update, and remove Reviews of Restaurants.
@@ -41,13 +42,14 @@ Yelp is a website that provides a users access to a database of businesses. User
   - A Timestamp detailing when the rating was posted.
   - Optional Photos
   - Required Text Area field
-  - A 'Funny', 'Useful', and 'Cool' rating of the Review
-- Users can read Reviews on Restaurant Profile Pages, Users' Profile Pages, and the Splash Page in order of Newest First, Oldest First, Highest Rating(5 Stars) First, or Lowest Rating(1 Star) First 
+  - A 'Funny', 'Useful', and 'Cool' rating of the Review 
+- Upon Submission, Reviews will be posted on the User's Profile and Restaurant's Profile Pages. Users can edit or delete their reviews from their Profile Settings Page. 
+- Users can read Reviews on Restaurant Profile Pages, Users' Profile Pages, and the Splash Page in order of Newest First, Oldest First, Highest Rating(5 Stars) First, or Lowest Rating(1 Star) First.
 
 ##### 4. Search Functionality
-- Users can search by business name, type, amenities.
-- Search by location (city or zip).
-- Incorporate map usage.
+- Users can search for Restaurants by Name and/or Keywords 
+- Users can search by location (city or zip), but not by address or Geographical Nearness
+- Using MapBox, Users can view businesses by a geographical search.
 
 ##### 5. Filter Functionality
 - Filter search results (price, category, and amenities).  
