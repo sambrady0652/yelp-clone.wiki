@@ -50,7 +50,7 @@ Yelp is a website that provides a users access to a database of businesses. User
 - Users can search for Restaurants by Name and/or Keywords 
 - Users can search by location (city or zip), but not by address or Geographical Nearness
 - Faceted Search using MapBox, Users can view businesses on map feature.
-- Faceted Search Checkbox to filter search results by Amenities (e.g. "Has Outdoor Seating") 
+- Faceted Search Checkbox Sidebar to filter search results by Amenities (e.g. "Has Outdoor Seating") 
 
 ##### 5. Site and Database are hosted by Heroku 
 
