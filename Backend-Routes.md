@@ -30,14 +30,14 @@ The following routes, defined in App, will render the component between NavBar a
 ### Restaurants 
 | Method    | URL              | Description                                               |
 | :---      | :---             | :---                                                      |
-|**GET**    |*/api/restaurants* |- returns all restaurants.                                |
-|**GET**    |*/api/restaurants/:id* |- returns a single restaurant. |
+|**GET**    |*/restaurants*    | returns all restaurants.                                |
+|**GET**    |*/restaurants/:id* | Renders a restaurant's Profile Page. |
 
 ### Reviews 
 | Method    | URL                           | Description                                               |
 | :---      | :---                          | :---                                                      |
-|**GET**    |*/api/restaurants/:id/reviews* |- returns all reviews associated with a single restaurant. |
-|**GET**    |*/api/users/:id/reviews*       |- returns all reviews associated with a single user.       |
-|**POST**   |*/api/reviews*                 |- submits a form, creating a new review instance.          |
-|**PATCH**  |*/api/reviews/:id*             |- submits a form, updating a single review.|
-|**DELETE** |*/api/reviews/:id*             |- from submission, sends *DESTROY* request for a single review.|
+|**GET**    |`/restaurants/:id/reviews` | Renders all reviews associated with a restaurant. |
+|**GET**    |`/restaurants/:id/reviews/new` | Renders New Review Form. |
+|**POST**   |`/restaurants/:id/reviews`     |Submits New Review form, creating a new review instance |
+|**PATCH**  |`/restaurant/:id/reviews/:id`             |- submits a form, updating a single review.|
+|**DELETE** |`/restaurant/:id/reviews/:id`            |- from submission, sends *DESTROY* request for a single review.|
