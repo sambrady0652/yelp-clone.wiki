@@ -2,12 +2,12 @@
 
 ### Users 
 | Method    | URL              | Description                                               |
-| :---      | :---             | :---                                                      |
-|**GET**    |*/api/users*      |- returns all users.                                       |
-|**POST**   |*/api/users*      |- submits a form, creating a new user instance.            |
-|**GET**    |*/api/users/:id*  |- returns a single user.                                   |
-|**PATCH**  |*/api/users/:id*  |- submits a form, updating a single user.                  |
-|**DELETE** |*/api/users/:id*  |- from submission, sends *DESTROY* request for single user.|
+| :---      | :---             | :---                                                      | 
+|**GET**    |`users/signup`    | Renders Sign Up Form                                      |
+|**POST**   |`/users`          |- submits Sign Up Form, creating a new user instance.      |
+|**GET**    |`/users/:id`      |- returns a single user's Profile Page.                     |
+|**PATCH**  |`/users/:id`      |- submits a form, updating a single user.                  |
+|**DELETE** |`/users/:id`      |- from submission, sends *DESTROY* request for single user.|
 
 ### Restaurants 
 | Method    | URL              | Description                                               |
