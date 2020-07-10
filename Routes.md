@@ -20,7 +20,7 @@ The following routes, defined in App, will render the component between NavBar a
 ### Users 
 | Method    | URL                  | Description                                               |
 | :---      | :---                 | :---                                                      | 
-|**GET**    |`users/signup`        | Renders Sign Up Form                                      |
+|**GET**    |`/users/signup`        | Renders Sign Up Form                                      |
 |**POST**   |`/users`              | Submits Sign Up Form, creating a new user instance.       |
 |**GET**    |`/users/:id`          | Renders a single user's Profile Page.                     |
 |**GET**    |`/users/:id/settings` | Renders Profile Information Form                          |
