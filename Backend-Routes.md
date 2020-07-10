@@ -8,12 +8,14 @@ All Pages excluding the Splash Page will follow this general structure:
      - Footer
 The following routes, defined in App, will render the component between NavBar and Footer.
 
-### Home and Login
+### Home, Search, and Login
 | Method    | URL                  | Description                                               |
 | :---      | :---                 | :---                                                      | 
 |**GET**    |`/`                   | Renders the Splash Page                                   |
 |**GET**    |`/login`              | Renders Login Form                                        |
 |**POST**   |`/`                   | Submits Login Form, logs user in, redirects to Home Page  |
+|**GET**    | `/search?<req.params>`| Renders table of search results. This table has a button to order search results by recency and rating|
+
 
 ### Users 
 | Method    | URL                  | Description                                               |
