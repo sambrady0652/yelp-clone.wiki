@@ -13,7 +13,7 @@ The following routes, defined in App, will render the component between NavBar a
 | :---      | :---                 | :---                                                      | 
 |**GET**    |`/`                   | Renders the Splash Page                                   |
 |**GET**    |`/login`              | Renders Login Form                                        |
-|**POST**   |`/`                   | Submits Login Form, logs user in, redirects to Home Page  |
+|**POST**   |`/login`              | Submits Login Form, logs user in, redirects to Splash Page  |
 |**GET**    | `/search?<req.params>`| Renders table of search results. This table has a button to order search results by recency and rating|
 
 
