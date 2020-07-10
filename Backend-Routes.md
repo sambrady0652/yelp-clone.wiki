@@ -1,4 +1,17 @@
-# Backend Routes 
+
+All Pages except the Splash Page will follow this general structure:
+
+- Root
+   - App
+     - NavBar(Containing the search fields and search button)
+     - (main component of page)
+     - Footer
+
+The following routes, defined in App, will render the component between NavBar and Footer.
+
+GET `/` Renders the Splash Page 
+GET `/login` Renders Login Form 
+POST `/` Submits Login Form, logs user in, redirects to Home Page 
 
 ### Users 
 | Method    | URL                  | Description                                               |
