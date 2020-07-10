@@ -4,7 +4,7 @@
 Welp is a website that allows users to view, review, and search restaurants in their area. Users can search for their favorite restaurants by name, keyword, or location and refine their searches by featured amenities available at each restaurant.
  
 ------
-### Plan for Implementation:
+### Implemented Features:
 ##### 1. User Accounts
 - A Guest Login Account is available to demo all features of the site as an Authorized User. 
 - New Users can create, read, update, and delete Account information to become an Authorized User. In order to create an account, users must provide the following information: 
