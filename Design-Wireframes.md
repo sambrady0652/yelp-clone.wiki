@@ -12,7 +12,9 @@
 
 ![Search Results](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/SearchResults.jpg?raw=true "Search Results")
 ![Search Results](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/RefineSearch.jpg?raw=true "Search Results")
-Users Profile Page 
+
+### Users Profile Page 
+
 ![User Profile](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/UserProfile1.jpg?raw=true "User Profile") 
 ![User Profile](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/UserProfile2.jpg?raw=true "User Profile")
 
