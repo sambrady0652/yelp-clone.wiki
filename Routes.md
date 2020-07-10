@@ -26,6 +26,9 @@ The following routes, defined in App, will render the component between NavBar a
 |**GET**    |`/users/:id/settings` | Renders editable Profile Information Form. Editable elements include profile picture, name, email, and password.                     |
 |**PATCH**  |`/users/:id`          | Submits Profile Information Form, updating a single user  |
 |**DELETE** |`/users/:id`          | Submits  *DESTROY* request for single user                |
+|**GET**    |`/users/:id/favorites` | Renders list of users favorite restaurants | 
+|**POST**    |`/users/:id/favorites` | Adds restaurant to User's Favorites List | 
+|**DELETE**    |`/users/:id/favorites/:id` | Removes restaurant from User's Favorites List | 
 
 
 ### Restaurants 
