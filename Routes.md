@@ -26,7 +26,6 @@ The following routes, defined in App, will render the component between NavBar a
 |**GET**    |`/users/:id/settings` | Renders Profile Information Form                          |
 |**PATCH**  |`/users/:id`          | Submits Profile Information Form, updating a single user  |
 |**DELETE** |`/users/:id`          | Submits  *DESTROY* request for single user                |
-|**GET**    |`/users/:id/settings/add_photo`| Renders Add Photo Drag/Drop Page.                |
 
 
 ### Restaurants 
