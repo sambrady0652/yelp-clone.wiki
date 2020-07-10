@@ -1,13 +1,14 @@
 # Backend Routes 
 
 ### Users 
-| Method    | URL              | Description                                               |
-| :---      | :---             | :---                                                      | 
-|**GET**    |`users/signup`    | Renders Sign Up Form                                      |
-|**POST**   |`/users`          |- submits Sign Up Form, creating a new user instance.      |
-|**GET**    |`/users/:id`      |- returns a single user's Profile Page.                     |
-|**PATCH**  |`/users/:id`      |- submits a form, updating a single user.                  |
-|**DELETE** |`/users/:id`      |- from submission, sends *DESTROY* request for single user.|
+| Method    | URL                  | Description                                               |
+| :---      | :---                 | :---                                                      | 
+|**GET**    |`users/signup`        | Renders Sign Up Form                                      |
+|**POST**   |`/users`              | Submits Sign Up Form, creating a new user instance.       |
+|**GET**    |`/users/:id`          | Renders a single user's Profile Page.                     |
+|**GET**    |`/users/:id/settings` | Renders Profile Information Form                          |
+|**PATCH**  |`/users/:id`          | Submits Profile Information Form, updating a single user  |
+|**DELETE** |`/users/:id`          | Submits  *DESTROY* request for single user                |
 
 ### Restaurants 
 | Method    | URL              | Description                                               |
