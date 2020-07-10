@@ -31,7 +31,6 @@ The following routes, defined in App, will render the component between NavBar a
 ### Restaurants 
 | Method    | URL              | Description                                               |
 | :---      | :---             | :---                                                      |
-|**GET**    |`/restaurants`    | Renders list of recommended restaurants.                  |
 |**GET**    |`/restaurants/:id` | Renders a restaurant's Profile Page. This includes a list of all of its reviews. |
 
 ### Reviews 
