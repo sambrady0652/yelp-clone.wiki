@@ -33,12 +33,11 @@ The following routes, defined in App, will render the component between NavBar a
 | Method    | URL              | Description                                               |
 | :---      | :---             | :---                                                      |
 |**GET**    |`/restaurants`    | Renders list of recommended restaurants.                  |
-|**GET**    |`/restaurants/:id` | Renders a restaurant's Profile Page. |
+|**GET**    |`/restaurants/:id` | Renders a restaurant's Profile Page. This includes a list of all of its reviews. |
 
 ### Reviews 
 | Method    | URL                           | Description                                               |
 | :---      | :---                          | :---                                                      |
-|**GET**    |`/restaurants/:id/reviews` | Renders all reviews associated with a restaurant. |
 |**GET**    |`/restaurants/:id/reviews/new` | Renders New Review Form. |
 |**POST**   |`/restaurants/:id/reviews`     |Submits New Review form, creating a new review instance |
 |**GET**    |`/restaurants/:id/reviews/:id/edit` | Renders Edit Review Form |
