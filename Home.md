@@ -1,6 +1,6 @@
 ### Welcome to the yelp-clone wiki!
 
-#### brought to you by 
+#### Brought to you by: 
 
 #### Stedman Houston, Nolan Crenshaw, Kenzi Wang, and Sam Brady
 
