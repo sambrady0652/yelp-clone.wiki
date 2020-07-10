@@ -22,6 +22,7 @@ Welp is a website that allows users to view, review, and search restaurants in t
    - Location
    - Photos
    - Reviews Score (see below for more details)
+- Authorized Users will have a Favorites Page, which shows all restaurants that the User has Favorited. Users can un-favorite Restaurants to remove them from this list. 
 - Authorized Users will have a Settings Page, which allows them to change their name, email, password, location, and edit their Reviews.
 > Note: Authorized Users do not have the ability to create, update, or remove Restaurants from the site at this time
 
@@ -34,7 +35,8 @@ Welp is a website that allows users to view, review, and search restaurants in t
    - Average Star Rating 
    - Reviews 
    - Amenities list - a checkbox-style indicator of various restaurant qualities (e.g. "Delivery", "Outdoor Seating", etc.)
-   - Keywords (e.g. "Pizza", "Burgers", etc.)
+   - Keyword Categories (e.g. "Pizza", "Burgers", etc.)
+- Restaurants with the most Favorites in each keyword category will be displayed on the Splash Page as the "Top Picks". 
 
 ##### 3. Reviews
 - Authorized Users can create, read, update, and remove Reviews of Restaurants.
