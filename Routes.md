@@ -23,7 +23,7 @@ The following routes, defined in App, will render the component between NavBar a
 |**GET**    |`/users/signup`        | Renders Sign Up Form                                      |
 |**POST**   |`/users`              | Submits Sign Up Form, creating a new user instance.       |
 |**GET**    |`/users/:id`          | Renders a single user's Profile Page.                     |
-|**GET**    |`/users/:id/settings` | Renders Profile Information Form                          |
+|**GET**    |`/users/:id/settings` | Renders editable Profile Information Form. Editable elements include profile picture, name, email, and password.                     |
 |**PATCH**  |`/users/:id`          | Submits Profile Information Form, updating a single user  |
 |**DELETE** |`/users/:id`          | Submits  *DESTROY* request for single user                |
 
