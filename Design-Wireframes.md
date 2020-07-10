@@ -32,8 +32,9 @@
 ![Restaurant Profile](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/RestaurantPage4.jpg?raw=true "Restaurant Profile")
 
 ### New Review Form Page
+![New Review Form Page](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/WriteReview.jpg?raw=true")
+>edit review for is identical to new review form. Just pre-populated.
 
-### Edit Review Form Page 
 
 ### Login Form Page
 ![Login Form](https://raw.githubusercontent.com/sambrady0652/yelp-clone/master/WireFrameDirectory/loginForm.jpg "Login Form")
