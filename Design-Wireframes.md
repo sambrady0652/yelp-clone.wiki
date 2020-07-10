@@ -1,5 +1,5 @@
 Signup Form 
-
+![Signup Form](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/SignUpForm.jpg?raw=true "Signup Form")
 Home Page 
 
 Search Results Page 
