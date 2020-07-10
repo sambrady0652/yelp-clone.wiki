@@ -11,6 +11,10 @@ Search Results Page
 Users Profile Page 
 ![User Profile](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/UserProfile1.jpg?raw=true "User Profile") 
 ![User Profile](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/UserProfile2.jpg?raw=true "User Profile")
+User Settings Page
+![User Settings Page](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/UserSetting1.png?raw=true "User Settings Page")
+![User Settings Page](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/UserSetting2.png?raw=true "User Settings Page")
+![User Settings Page](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/UserSetting3.png?raw=true "User Settings Page")
 Restaurant Profile Page 
 ![Restaurant Profile](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/RestaurantPage1.jpg?raw=true "Restaurant Profile")
 ![Restaurant Profile](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/RestaurantPage2.jpg?raw=true "Restaurant Profile")
