@@ -2,11 +2,14 @@
 ---
 
 #### Team: 
-Stedman Houston, Nolan Crenshaw, Kenzi Wang, and Sam Brady
+- Stedman Houston
+- Nolan Crenshaw
+- Kenzi Wang
+- Sam Brady
 
 ---
  
-#### Index:
+#### Contents:
 - Features List: high-level overview of the features available in the application
 - Backend Routes: List of all route paths and their functions on the backend server
 - Frontend Routes: List of all route paths and their functions on the frontend server
