@@ -7,7 +7,9 @@
 ![Home Page](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/HomePage2.jpg?raw=true "Home Page")
 ![Home Page](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/HomePage3.jpg?raw=true "Home Page")
 ![Home Page](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/HomePage4.jpg?raw=true "Home Page")
-Search Results Page 
+
+### Search Results Page 
+
 ![Search Results](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/SearchResults.jpg?raw=true "Search Results")
 ![Search Results](https://github.com/sambrady0652/yelp-clone/blob/master/WireFrameDirectory/RefineSearch.jpg?raw=true "Search Results")
 Users Profile Page 
