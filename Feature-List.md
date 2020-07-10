@@ -64,4 +64,4 @@ Welp is a website that allows users to view, review, and search restaurants in t
 - README will contain Screenshots of Implementation, Code Snippets, and detailed information of each Feature.
 - Documentation will contain schemas and wireframes.
 
-#### Database Schema Draft available [Here](#https://dbdiagram.io/d/5f06559b0425da461f046e5e)
+#### Database Schema Draft available [Here](https://dbdiagram.io/d/5f06559b0425da461f046e5e)
