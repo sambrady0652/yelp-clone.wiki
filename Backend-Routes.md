@@ -39,5 +39,6 @@ The following routes, defined in App, will render the component between NavBar a
 |**GET**    |`/restaurants/:id/reviews` | Renders all reviews associated with a restaurant. |
 |**GET**    |`/restaurants/:id/reviews/new` | Renders New Review Form. |
 |**POST**   |`/restaurants/:id/reviews`     |Submits New Review form, creating a new review instance |
-|**PATCH**  |`/restaurant/:id/reviews/:id`             |- submits a form, updating a single review.|
-|**DELETE** |`/restaurant/:id/reviews/:id`            |- from submission, sends *DESTROY* request for a single review.|
+|**GET**    |`/restaurants/:id/reviews/:id/edit` | Renders Edit Review Form |
+|**PATCH**  |`/restaurants/:id/reviews/:id`     |Submits Edit Review Form, updating a single review.|
+|**DELETE** |`/restaurants/:id/reviews/:id`            |Submits *destroy* request for a single review.|
