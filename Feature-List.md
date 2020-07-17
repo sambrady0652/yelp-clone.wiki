@@ -50,15 +50,11 @@ Welp is a website that allows users to view, review, and search restaurants in t
 - Users can read Reviews on Restaurant Profile Pages, Users' Profile Pages, and the Splash Page in order of Newest First, Oldest First, Highest Rating(5 Stars) First, or Lowest Rating(1 Star) First.
 
 ##### 4. Search Functionality
-- Users can search for Restaurants by Name and/or Keywords 
-- Users can search by location (city or zip), but not by address or Geographical Nearness
-- Faceted Search using MapBox, Users can view businesses on map feature.
-- Faceted Search Checkbox Sidebar to filter search results by Amenities (e.g. "Has Outdoor Seating") 
+- Users can search for Restaurants by Keywords 
 
 ##### 5. Site and Database are hosted by Heroku 
 
 ##### 6. Expanded Social Features
-- Users have a Friends List they can Add and Remove other Users to/from 
 - Users have a Favorites List they can Add and Remove Restaurants to/from
 - Restaurants with the most Favorites in each category (e.g. "Pizza") can be designated "Top Choice" on their Profile Page
 
